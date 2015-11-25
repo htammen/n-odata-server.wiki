@@ -115,9 +115,9 @@ Implemented functionality.
 The config parameter can be set as option parameter in component-config.js of the server application.
 E.g.
 ```
-  &quot;n-odata-server&quot;: {
-    &quot;path&quot;: &quot;/odata/*&quot;,
-		&quot;maxpagesize&quot;: &quot;2&quot;
+  "n-odata-server": {
+    "path": "/odata/*",
+		"maxpagesize": "2"
   }
 ````
 The default value for this parameter (if not specified) is 1000.
