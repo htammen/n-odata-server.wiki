@@ -139,9 +139,9 @@ Implementation finished.
 The server application can define the prefix now in `server/component-config.json`.
 The example above can be realized like following:
 ```
-  &quot;n-odata-server&quot;: {
-    &quot;path&quot;: &quot;/myservice/*&quot;,
-		&quot;maxpagesize&quot;: &quot;200&quot;
+  "n-odata-server": {
+    "path": "/myservice/*",
+		"maxpagesize": "200"
   }
 ```
  
