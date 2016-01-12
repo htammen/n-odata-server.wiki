@@ -25,6 +25,20 @@ Simply create a [Cloud9](#edit-cloud9) workspace from the mentioned github repo,
 start it. Your application is then provided at a URL that you can find, if you click the "Share" button in the upper right
 corner of your workspace. Run this URL in a browser and add the `/odata` suffix to get the service document.  
 E.g.: `https://n-odata-server-example-htammen.c9users.io/odata'
+
+## Developing the n-odata-server npm package
+Cause we use typescript as development language the ts files have to be transpiled into js files. This can be done on-the-fly in Cloud9 by simply
+running grunt  
+Open a terminal in your n-odata-server workspace and type
+```
+grunt
+```   
+or
+```
+grunt ts
+``` 
+
+The files in the `lib` folder are now watched and on every change of a ts-file the typescript compiler tsc is invoked.
   
 ## Working on n-odata-server and n-odata-server-example in Cloud9
 You want to make changes to the n-odata-server package and test them in the n-odata-server-example application? That's
