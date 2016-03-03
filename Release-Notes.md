@@ -1,5 +1,6 @@
 Find the Release Notes for the several releases here
 
+Version [0.3.8](ReleaseNotes_0_3_8)      
 Version [0.3.7](ReleaseNotes_0_3_7)      
 Version [0.3.6](ReleaseNotes_0_3_6)    
 Version [0.3.5](ReleaseNotes_0_3_5)  
