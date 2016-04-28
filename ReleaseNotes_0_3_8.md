@@ -22,9 +22,9 @@ Example: A customer has many contacts and a contact belongs to exactly one custo
 PUT http://0.0.0.0:3000/odata/Contacts(1)
 Body:
 {
-      &quot;customer&quot;: {
-          &quot;__metadata&quot;: {
-              &quot;uri&quot;: &quot;http://0.0.0.0:3000/odata/Customers(3)&quot;
+      "customer": {
+          "__metadata": {
+              "uri": "http://0.0.0.0:3000/odata/Customers(3)"
           }
       }
 }
@@ -51,15 +51,15 @@ Example: A customer has many contacts and a contact belongs to exactly one custo
 POST http://0.0.0.0:3000/odata/Contacts
 Body:
 {
-        &quot;firstname&quot;: &quot;Werner&quot;,
-        &quot;lastname&quot;: &quot;Wüterich&quot;,
-        &quot;phone&quot;: &quot;0511 123456&quot;,
-        &quot;mobile&quot;: &quot;+49 170 8822491&quot;,
-        &quot;email&quot;: &quot;helmut.tammen@gmx.de&quot;,
-        &quot;address&quot;: &quot;My Home&quot;,
-        &quot;customer&quot;: {
-          &quot;__metadata&quot;: {
-            &quot;uri&quot;: &quot;http://0.0.0.0:3000/odata/Customers(23)&quot;
+        "firstname": "Werner",
+        "lastname": "Wüterich",
+        "phone": "0511 123456",
+        "mobile": "+49 170 8822491",
+        "email": "helmut.tammen@gmx.de",
+        "address": "My Home",
+        "customer": {
+          "__metadata": {
+            "uri": "http://0.0.0.0:3000/odata/Customers(23)"
           }
         }
 }
@@ -88,9 +88,9 @@ returned
 
 ```
 {
-  &quot;value&quot;: [
+  "value": [
     {
-      &quot;url&quot;: &quot;http://0.0.0.0:3000/odata/contacts(1)&quot;
+      "url": "http://0.0.0.0:3000/odata/contacts(1)"
     }
   ]
 } 
@@ -99,9 +99,9 @@ with lowercase **contacts** cause the association parameter is **contacts** but 
 
 ```
 {
-  &quot;value&quot;: [
+  "value": [
     {
-      &quot;url&quot;: &quot;http://0.0.0.0:3000/odata/Contacts(1)&quot;
+      "url": "http://0.0.0.0:3000/odata/Contacts(1)"
     }
   ]
 }

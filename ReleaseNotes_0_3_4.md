@@ -70,44 +70,44 @@ The following PUT request updates the Customer with id 34 and updates its contac
 
 ```
 {
-    &quot;CompanyName&quot;: &quot;Alfreds Futterkiste&quot;,
-    &quot;ContactName&quot;: &quot;Maria Anders&quot;,
-    &quot;ContactTitle&quot;: &quot;Sales Representative&quot;,
-    &quot;Address&quot;: &quot;Obere Str. 57&quot;,
-    &quot;City&quot;: &quot;Hannover&quot;,
-    &quot;Region&quot;: null,
-    &quot;PostalCode&quot;: &quot;30159&quot;,
-    &quot;Country&quot;: &quot;Germany&quot;,
-    &quot;Phone&quot;: &quot;0511-0074321&quot;,
-    &quot;Fax&quot;: &quot;0511-0076545&quot;,
-    &quot;EMail&quot;: null,
-    &quot;Rating&quot;: 4.4,
-    &quot;contacts&quot;: [
+    "CompanyName": "Alfreds Futterkiste",
+    "ContactName": "Maria Anders",
+    "ContactTitle": "Sales Representative",
+    "Address": "Obere Str. 57",
+    "City": "Hannover",
+    "Region": null,
+    "PostalCode": "30159",
+    "Country": "Germany",
+    "Phone": "0511-0074321",
+    "Fax": "0511-0076545",
+    "EMail": null,
+    "Rating": 4.4,
+    "contacts": [
       {
-        &quot;firstname&quot;: &quot;Fridolin&quot;,
-        &quot;lastname&quot;: &quot;Firestone&quot;,
-        &quot;phone&quot;: &quot;+49 511 999999&quot;,
-        &quot;mobile&quot;: &quot;+49 170 888888&quot;,
-        &quot;email&quot;: &quot;f.firestoner@veryfast.com&quot;,
-        &quot;address&quot;: &quot;[object Object]&quot;,
-        &quot;id&quot;: 36
+        "firstname": "Fridolin",
+        "lastname": "Firestone",
+        "phone": "+49 511 999999",
+        "mobile": "+49 170 888888",
+        "email": "f.firestoner@veryfast.com",
+        "address": "[object Object]",
+        "id": 36
       },
       {
-        &quot;firstname&quot;: &quot;Helmut&quot;,
-        &quot;lastname&quot;: &quot;Tammen&quot;,
-        &quot;phone&quot;: &quot;+49 5139 9848140&quot;,
-        &quot;mobile&quot;: &quot;+49 170 8822491&quot;,
-        &quot;email&quot;: &quot;h.tammen@tammen-it-solutions.de&quot;,
-        &quot;address&quot;: &quot;[object Object]&quot;
+        "firstname": "Helmut",
+        "lastname": "Tammen",
+        "phone": "+49 5139 9848140",
+        "mobile": "+49 170 8822491",
+        "email": "h.tammen@tammen-it-solutions.de",
+        "address": "[object Object]"
       },
       {
-        &quot;firstname&quot;: &quot;Alina-Kristin&quot;,
-        &quot;lastname&quot;: &quot;Tammen&quot;,
-        &quot;phone&quot;: &quot;+49 5139 9848140&quot;,
-        &quot;mobile&quot;: &quot;+49 163 564545&quot;,
-        &quot;email&quot;: &quot;alina-t@gmail.com&quot;,
-        &quot;address&quot;: &quot;Magdeburg&quot;,
-        &quot;id&quot;: 37
+        "firstname": "Alina-Kristin",
+        "lastname": "Tammen",
+        "phone": "+49 5139 9848140",
+        "mobile": "+49 163 564545",
+        "email": "alina-t@gmail.com",
+        "address": "Magdeburg",
+        "id": 37
       }
     ]
     

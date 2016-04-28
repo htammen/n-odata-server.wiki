@@ -1,4 +1,13 @@
-##Welcome to the n-odata-server wiki!
+```
+                        _       _                                           
+  _ __         ___   __| | __ _| |_ __ _       ___  ___ _ ____   _____ _ __ 
+ | '_ \ _____ / _ \ / _` |/ _` | __/ _` |_____/ __|/ _ \ '__\ \ / / _ \ '__|
+ | | | |_____| (_) | (_| | (_| | || (_| |_____\__ \  __/ |   \ V /  __/ |   
+ |_| |_|      \___/ \__,_|\__,_|\__\__,_|     |___/\___|_|    \_/ \___|_|   
+                                                                            
+```
+
+## Welcome to the n-odata-server wiki!
 Here you find detail information about the project as well as developer information.
 
 ### Release Notes
@@ -43,6 +52,10 @@ anything else. Otherwise insert this line into the beginning of the file.
 Typings downloads the type definitions to the folder `typings`. It is not necessary to checkin the downloaded type definitions 
 cause they can all be automatically downloaded by typing `typings install` on the command line (similar as node modules). The 
 only file that needs to be available in the Git repository is `typings.json` that is stored in the root directory of the project.
+
+#### Testing
+Testing of n-odata-server is done with mocha, chai, sinon and some other tools that are described on the [test](tests) page of this wiki.
+
 #### Edit on the Web with Cloud9 <a id="edit-cloud9"></a>
 To get an easy entry into contributing to the project you can use the Cloud9 development platform. 
 [Cloud9](https://c9.io/) is a great Web-based development platform for node.js projects. You don't have to download or buy 
