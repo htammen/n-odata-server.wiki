@@ -15,6 +15,10 @@ Read what has changed in the last releases. This link leads to the page that sho
 their notes.
 [Release Notes](Release Notes)
 
+### Tutorials
+We plan to write a series of tutorials that demonstrate the use of n-odata-server.  
+The first tutorial that is already available is the Getting started tutorial.  
+* [Getting started](tutorial_01.md)
 
 ### Developer information
 Read this if you want to contribute to the project or if you want to fork it and do some further development in
