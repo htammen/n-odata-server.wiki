@@ -157,7 +157,7 @@ Enter an empty property name when done.
 ? Required? No
 ? Default value[leave blank for none]: 
 ```
-When you now look at your folders and files you'll see that a common/models folder with two files in it have been created
+If you now look at your folders and files you'll see that a common/models folder with two files in it have been created
 
 ```
 ├── client
