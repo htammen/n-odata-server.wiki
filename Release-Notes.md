@@ -1,3 +1,5 @@
+### Since version 0.3.14 you find our release note in the [CHANGELOG](https://github.com/htammen/n-odata-server/blob/master/CHANGELOG.md) file of the main repository
+
 Find the Release Notes for the several releases here
 
 Version [0.3.13](ReleaseNotes_0_3_13)      
