@@ -21,6 +21,10 @@ The first tutorials are already available.
 * [Getting started](tutorial_01)
 * [Deploying n-odata-server App to CF Platform (YaaS)](tutorial_01_02_yaas)
 
+### Authentication and Authorization
+n-odata-server leverages the authentication and authorization mechanisms supplied by loopback. 
+We have provided this [wiki page](authorization) to help you get started easily with this topic.
+
 ### Developer information
 Read this if you want to contribute to the project or if you want to fork it and do some further development in
 your forked repository
