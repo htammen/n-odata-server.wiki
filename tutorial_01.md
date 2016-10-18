@@ -30,24 +30,26 @@ slc loopback
 on the command line. Answer the questions that this program asks.
 
 ```
-     _-----_
-    |       |    .--------------------------.
-    |--(o)--|    |  Let's create a LoopBack |
-   `---------´   |       application!       |
-    ( _´U`_ )    '--------------------------'
-    /___A___\    
+
+     _-----_     
+    |       |    ╭──────────────────────────╮
+    |--(o)--|    │  Let's create a LoopBack │
+   `---------´   │       application!       │
+    ( _´U`_ )    ╰──────────────────────────╯
+    /___A___\   /
      |  ~  |     
    __'.___.'__   
  ´   `  |° ´ Y ` 
 
 ? What's the name of your application? tutorial_01
-? Enter name of the directory to contain the project: n_odata_server_tut_01
-   create n_odata_server_tut_01/
-     info change the working directory to n_odata_server_tut_01
+? Enter name of the directory to contain the project: n_odata_server_tut_001
+   create n_odata_server_tut_001/
+     info change the working directory to n_odata_server_tut_001
 
-? What kind of application do you have in mind? empty-server (An empty LoopBack API, without any configured models or datasources)
+? What kind of application do you have in mind? api-server (A LoopBack API server with local User auth)
+? Which version of LoopBack would you like to use? 2.x
 ```
-Choose `empty-server` as kind of application. When you press enter the loopback client generates a complete program skeleton for you. At the end you should see something like this:
+Choose `api-server` as kind of application and version `2.x`. When you press enter the loopback client generates a complete program skeleton for you. At the end you should see something like this:
   
 ```
 Next steps:
@@ -86,22 +88,12 @@ CD into your directory and have a look at the created folders and files. It shou
     └── server.js
 
 ```
-## Create a datasource
-We want to store our data in a database / datastore. Loopback supports serveral datastores. In this tutorial we use for simplicity reasons an In-Memory-Datastore which stores it's data not only in memory but also in a text file. So the data is available also after restarting the server. To create a datastore run the following slc command in a command line window.
-```
-slc loopback:datasource
-```
-Enter the following data
-
-```
-? Enter the data-source name: db
-? Select the connector for db: In-memory db (supported by StrongLoop)
-Connector-specific configuration:
-? window.localStorage key to use for persistence (browser only): 
-? Full path to file for persistence (server only): storage/data.json 
-```
-After you ran this command the file `server/datsource.json` should look like this.
-
+## Adjust the default datasource
+We want to store our data in a database / datastore. Loopback supports serveral datastores. 
+In this tutorial we use for simplicity reasons an In-Memory-Datastore which stores it's data not only in memory 
+but also in a text file. So the data is available also after restarting the server.   
+The datastore has already been created as in-memory-only database. To enable saving data to a file we have to
+add a single line to the file `server/datasource.json`
 ```
 {
   "db": {
@@ -111,7 +103,8 @@ After you ran this command the file `server/datsource.json` should look like thi
     "connector": "memory"
   }
 }
-``` 
+```
+We add the line `"file": "storage/data.json",` to the file.
 
 After you created the datasource you have to create the data file manually. So enter the follwoing two commands.
 
@@ -157,6 +150,7 @@ Enter an empty property name when done.
 ? Required? No
 ? Default value[leave blank for none]: 
 ```
+_Please enter a space for the default value. Otherwise loopback complains_  
 If you now look at your folders and files you'll see that a common/models folder with two files in it have been created
 
 ```
