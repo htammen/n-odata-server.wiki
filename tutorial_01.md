@@ -42,9 +42,9 @@ on the command line. Answer the questions that this program asks.
  ´   `  |° ´ Y ` 
 
 ? What's the name of your application? tutorial_01
-? Enter name of the directory to contain the project: n_odata_server_tut_001
-   create n_odata_server_tut_001/
-     info change the working directory to n_odata_server_tut_001
+? Enter name of the directory to contain the project: n_odata_server_tut_01
+   create n_odata_server_tut_01/
+     info change the working directory to n_odata_server_tut_01
 
 ? What kind of application do you have in mind? api-server (A LoopBack API server with local User auth)
 ? Which version of LoopBack would you like to use? 2.x
