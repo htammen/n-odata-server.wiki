@@ -20,6 +20,7 @@ We plan to write a series of tutorials that demonstrate the use of n-odata-serve
 The first tutorials are already available.  
 * [Getting started](tutorial_01)
 * [Deploying n-odata-server App to CF Platform (YaaS)](tutorial_01_02_yaas)
+* [Saving data of n-odata-server App into MongoDB database](tutorial_01_03_mongodb)
 
 ### Authentication and Authorization
 n-odata-server leverages the authentication and authorization mechanisms supplied by loopback. 
